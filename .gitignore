@@ -7,3 +7,4 @@ models/*
 mlruns/
 .env
 .ipynb_checkpoints/
+data/company_db/
