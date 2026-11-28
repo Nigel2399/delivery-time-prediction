@@ -8,3 +8,4 @@ mlruns/
 .env
 .ipynb_checkpoints/
 data/company_db/
+*.egg-info/
