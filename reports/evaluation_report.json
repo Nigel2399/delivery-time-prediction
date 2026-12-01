@@ -1,0 +1,173 @@
+{
+  "overall": {
+    "mae": 2.482848223950128,
+    "rmse": 3.120340559539656,
+    "r2": 0.9078768451080165,
+    "within_5_min_pct": 89.575
+  },
+  "error_by_segment": {
+    "city": [
+      {
+        "city": "Bengaluru",
+        "orders": 1440,
+        "mae": 2.54
+      },
+      {
+        "city": "Hyderabad",
+        "orders": 634,
+        "mae": 2.53
+      },
+      {
+        "city": "Delhi",
+        "orders": 796,
+        "mae": 2.47
+      },
+      {
+        "city": "Mumbai",
+        "orders": 1130,
+        "mae": 2.39
+      }
+    ],
+    "traffic": [
+      {
+        "traffic": "Jam",
+        "orders": 377,
+        "mae": 2.58
+      },
+      {
+        "traffic": "High",
+        "orders": 1028,
+        "mae": 2.52
+      },
+      {
+        "traffic": "Low",
+        "orders": 1168,
+        "mae": 2.5
+      },
+      {
+        "traffic": "Medium",
+        "orders": 1427,
+        "mae": 2.42
+      }
+    ],
+    "weather": [
+      {
+        "weather": NaN,
+        "orders": 39,
+        "mae": 3.18
+      },
+      {
+        "weather": "Foggy",
+        "orders": 404,
+        "mae": 2.67
+      },
+      {
+        "weather": "Stormy",
+        "orders": 171,
+        "mae": 2.57
+      },
+      {
+        "weather": "Rainy",
+        "orders": 795,
+        "mae": 2.49
+      },
+      {
+        "weather": "Cloudy",
+        "orders": 1029,
+        "mae": 2.44
+      },
+      {
+        "weather": "Sunny",
+        "orders": 1562,
+        "mae": 2.43
+      }
+    ],
+    "vehicle_type": [
+      {
+        "vehicle_type": "bicycle",
+        "orders": 441,
+        "mae": 2.67
+      },
+      {
+        "vehicle_type": "motorcycle",
+        "orders": 2167,
+        "mae": 2.46
+      },
+      {
+        "vehicle_type": "scooter",
+        "orders": 1392,
+        "mae": 2.46
+      }
+    ],
+    "festival": [
+      {
+        "festival": "Yes",
+        "orders": 206,
+        "mae": 2.65
+      },
+      {
+        "festival": "No",
+        "orders": 3794,
+        "mae": 2.47
+      }
+    ]
+  },
+  "feature_importance": [
+    {
+      "raw_column": "customer_lat",
+      "mae_increase_min": 14.269
+    },
+    {
+      "raw_column": "customer_lon",
+      "mae_increase_min": 14.186
+    },
+    {
+      "raw_column": "restaurant_lat",
+      "mae_increase_min": 14.152
+    },
+    {
+      "raw_column": "restaurant_lon",
+      "mae_increase_min": 14.095
+    },
+    {
+      "raw_column": "traffic",
+      "mae_increase_min": 3.391
+    },
+    {
+      "raw_column": "vehicle_type",
+      "mae_increase_min": 1.601
+    },
+    {
+      "raw_column": "weather",
+      "mae_increase_min": 1.288
+    },
+    {
+      "raw_column": "items_count",
+      "mae_increase_min": 1.14
+    },
+    {
+      "raw_column": "order_time",
+      "mae_increase_min": 0.85
+    },
+    {
+      "raw_column": "festival",
+      "mae_increase_min": 0.543
+    },
+    {
+      "raw_column": "rider_rating",
+      "mae_increase_min": 0.29
+    },
+    {
+      "raw_column": "order_id",
+      "mae_increase_min": 0.0
+    },
+    {
+      "raw_column": "rider_age",
+      "mae_increase_min": -0.0
+    },
+    {
+      "raw_column": "city",
+      "mae_increase_min": -0.002
+    }
+  ]
+}
