@@ -1,0 +1,49 @@
+# =========================================================
+# Central settings for the Delivery Time Prediction project.
+# Change values HERE - never hardcode them in Python files.
+# Paths are relative to the project root folder.
+# =========================================================
+
+paths:
+  db: data/company_db/orders.db
+  raw_data: data/raw/orders.csv
+  processed_data: data/processed/orders_clean.csv
+  model: models/model.joblib
+  model_metadata: models/model_metadata.json
+  reports_dir: reports
+  logs_dir: logs
+
+split:
+  test_fraction: 0.2          # newest 20% of orders used for testing
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: delivery-time-prediction
+
+# Every model listed here gets trained and compared.
+# "class" = which scikit-learn model, "params" = its settings.
+models:
+  baseline_mean:
+    class: DummyRegressor
+    params:
+      strategy: mean
+
+  ridge:
+    class: Ridge
+    params:
+      alpha: 1.0
+
+  random_forest:
+    class: RandomForestRegressor
+    params:
+      n_estimators: 200
+      max_depth: 12
+      n_jobs: -1
+      random_state: 42
+
+  hist_gradient_boosting:
+    class: HistGradientBoostingRegressor
+    params:
+      max_iter: 600
+      learning_rate: 0.03
+      random_state: 42
