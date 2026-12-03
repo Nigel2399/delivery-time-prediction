@@ -47,3 +47,8 @@ models:
       max_iter: 600
       learning_rate: 0.03
       random_state: 42
+      
+monitoring:
+  psi_warning: 0.1
+  psi_drift: 0.25
+  report_path: reports/drift_report.json

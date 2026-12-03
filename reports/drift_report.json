@@ -1,0 +1,104 @@
+{
+  "new_data": "data/new/orders_drifted.csv",
+  "verdict": "DRIFT DETECTED - investigate and consider retraining",
+  "features": [
+    {
+      "feature": "rider_rating",
+      "psi": 5.636,
+      "train_avg": 4.495,
+      "new_avg": 3.891,
+      "status": "DRIFT"
+    },
+    {
+      "feature": "PREDICTED_MINUTES",
+      "psi": 2.207,
+      "train_avg": 33.031,
+      "new_avg": 50.452,
+      "status": "DRIFT"
+    },
+    {
+      "feature": "distance_km",
+      "psi": 1.959,
+      "train_avg": 4.079,
+      "new_avg": 10.172,
+      "status": "DRIFT"
+    },
+    {
+      "feature": "weather",
+      "psi": 0.549,
+      "train_avg": NaN,
+      "new_avg": NaN,
+      "status": "DRIFT"
+    },
+    {
+      "feature": "traffic",
+      "psi": 0.242,
+      "train_avg": NaN,
+      "new_avg": NaN,
+      "status": "WARNING"
+    },
+    {
+      "feature": "items_count",
+      "psi": 0.004,
+      "train_avg": 4.014,
+      "new_avg": 3.954,
+      "status": "STABLE"
+    },
+    {
+      "feature": "rider_age",
+      "psi": 0.004,
+      "train_avg": 33.399,
+      "new_avg": 33.559,
+      "status": "STABLE"
+    },
+    {
+      "feature": "order_hour",
+      "psi": 0.002,
+      "train_avg": 11.559,
+      "new_avg": 11.536,
+      "status": "STABLE"
+    },
+    {
+      "feature": "day_of_week",
+      "psi": 0.001,
+      "train_avg": 3.018,
+      "new_avg": 3.018,
+      "status": "STABLE"
+    },
+    {
+      "feature": "city",
+      "psi": 0.001,
+      "train_avg": NaN,
+      "new_avg": NaN,
+      "status": "STABLE"
+    },
+    {
+      "feature": "is_peak",
+      "psi": 0.0,
+      "train_avg": 0.212,
+      "new_avg": 0.206,
+      "status": "STABLE"
+    },
+    {
+      "feature": "vehicle_type",
+      "psi": 0.0,
+      "train_avg": NaN,
+      "new_avg": NaN,
+      "status": "STABLE"
+    },
+    {
+      "feature": "is_weekend",
+      "psi": 0.0,
+      "train_avg": 0.291,
+      "new_avg": 0.289,
+      "status": "STABLE"
+    },
+    {
+      "feature": "festival",
+      "psi": 0.0,
+      "train_avg": NaN,
+      "new_avg": NaN,
+      "status": "STABLE"
+    }
+  ]
+}
