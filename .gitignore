@@ -11,3 +11,6 @@ data/company_db/
 *.egg-info/mlflow.db
 mlartifacts/
 logs/
+mlflow.db
+mlruns/
+mlartifacts/
