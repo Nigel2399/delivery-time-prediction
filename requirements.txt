@@ -6,3 +6,4 @@ matplotlib
 pyyaml
 fastapi
 uvicorn[standard]
+skops
